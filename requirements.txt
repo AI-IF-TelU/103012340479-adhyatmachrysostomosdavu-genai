@@ -12,3 +12,8 @@ imageio
 torchinfo
 torchview
 graphviz
+h5py
+gdown
+peft
+sentence-transformers
+accelerate
